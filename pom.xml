@@ -1,6 +1,6 @@
-<project xmlns="http://apache.org"
-         xmlns:xsi="http://w3.org"
-         xsi:schemaLocation="http://apache.org http://apache.org">
+<project xmlns="http:&#47;&#47;maven.apache.org&#47;POM&#47;4.0.0"
+         xmlns:xsi="http:&#47;&#47;www.w3.org&#47;2001&#47;XMLSchema-instance"
+         xsi:schemaLocation="http:&#47;&#47;maven.apache.org&#47;POM&#47;4.0.0 http:&#47;&#47;maven.apache.org&#47;xsd&#47;maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>ru.nosmiworld</groupId>
@@ -16,11 +16,11 @@
     <repositories>
         <repository>
             <id>papermc</id>
-            <url>https://papermc.io</url>
+            <url>https:&#47;&#47;repo.papermc.io&#47;repository&#47;maven-public&#47;</url>
         </repository>
         <repository>
             <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
+            <url>https:&#47;&#47;jitpack.io</url>
         </repository>
     </repositories>
 
