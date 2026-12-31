@@ -1,0 +1,12 @@
+name: NosmiNewYear
+version: 1.0
+main: ru.nosmiworld.nosminewyear.NosmiNewYear
+api-version: '1.21'
+depend: [Vault]
+author: NosmiWorld
+
+commands:
+  ng:
+    description: Новогодняя рулетка
+    aliases: [novigod]
+    usage: /ng
